@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#171717">
+<meta name="description" content="Shop sneakers, clothes and accessories at Kamau Shop. Order directly through WhatsApp in Kenya.">
+<title>Kamau Shop | Shop Smart, Live Better</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="topline">KAMAU SHOP <span>Fashion • Sneakers • Accessories</span><span>Kenya</span></div>
+<header class="site-header">
+  <a class="brand" href="index.html"><span class="brand-mark">K</span><span>KAMAU <b>SHOP</b><small>SHOP SMART, LIVE BETTER</small></span></a>
+  <form class="search" id="searchForm"><input id="searchInput" type="search" placeholder="Search shoes, clothes and more..." aria-label="Search products"><button aria-label="Search">⌕</button></form>
+  <button class="cart-link" type="button" onclick="openCart()">🛒 <span>Cart</span> <b id="cartCount">0</b></button>
+</header>
+<nav class="nav"><a class="active" href="index.html">Home</a><a href="#products" data-category="Shoes">Shoes</a><a href="#products" data-category="Clothes">Clothes</a><a href="#products" data-category="Accessories">Accessories</a><a href="#how-to-order">How to order</a></nav>
+<main>
+<section class="hero">
+ <div class="hero-copy"><p class="eyebrow">YOUR STYLE. YOUR MOVE.</p><h1>LOOK GOOD.<br><em>FEEL GREAT.</em></h1><p>Fresh sneakers, clothes and accessories — all in one place.</p><a class="btn" href="#products">Shop collection <span>→</span></a><div class="hero-note">LOCAL SHOPPING • EASY WHATSAPP ORDERS</div></div>
+ <div class="hero-art hero-slider" aria-label="Featured Kamau Shop products">
+  <div class="orange-disc"></div>
+  <div class="hero-photo-frame"><img id="heroSlideImage" src="assets/products/red-black-sneakers.jpg" alt="Featured Kamau Shop product"></div>
+  <div class="hero-slide-tag">KAMAU SHOP <span>NEW STYLE</span></div>
+  <div class="hero-caption" id="heroSlideCaption">FRESH PICKS<br><b>JUST FOR YOU</b></div>
+  <div class="hero-dots" id="heroSlideDots" aria-label="Featured product slides"></div>
+</div>
+</section>
+<section class="trust-row"><div>✓ <span><b>Real product photos</b><small>Photos supplied by the shop</small></span></div><div>✓ <span><b>Order on WhatsApp</b><small>Confirm before paying</small></span></div><div>✓ <span><b>Kenya delivery</b><small>Delivery details confirmed by chat</small></span></div></section>
+<section class="section" id="products">
+ <div class="section-head"><div><p class="eyebrow">THE COLLECTION</p><h2>Find your next favourite</h2></div><span id="resultCount" class="muted"></span></div>
+ <div class="filters"><button class="filter active" data-filter="All">All products</button><button class="filter" data-filter="Shoes">Shoes</button><button class="filter" data-filter="Clothes">Clothes</button><button class="filter" data-filter="Accessories">Accessories</button></div>
+ <div class="product-grid" id="productGrid"></div>
+</section>
+<section class="how" id="how-to-order"><p class="eyebrow">SIMPLE & DIRECT</p><h2>How ordering works</h2><div class="steps"><div><b>01</b><h3>Choose your item</h3><p>Browse products and select your size or preferred option.</p></div><div><b>02</b><h3>Send your order</h3><p>Your order details open in WhatsApp for you to review and send.</p></div><div><b>03</b><h3>Confirm with us</h3><p>We confirm availability, delivery fee, total price and safe payment instructions.</p></div></div><p class="safety">Please wait for confirmation before making any payment. Product availability and delivery charges are confirmed on WhatsApp.</p></section>
+
+</main>
+<footer><div class="footer-brand">KAMAU <b>SHOP</b><p>Shop Smart, Live Better.</p></div><div><b>Need help?</b><p>Contact us directly on WhatsApp</p><a class="whatsapp" href="https://wa.me/254102525574" target="_blank" rel="noopener">☏ WhatsApp: 0102525574</a></div><small>© <span id="year"></span> Kamau Shop. All rights reserved.</small></footer>
+<div id="cartDrawerMount"></div><div id="chatWidgetMount"></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="supabase-config.js"></script><script src="auth.js"></script><script src="app.js"></script>
+</body></html>
